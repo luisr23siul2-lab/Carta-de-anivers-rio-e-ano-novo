@@ -1,0 +1,19 @@
+CONVITE DIGITAL PARA BIA
+
+Arquivos:
+- index.html: textos e estrutura do site. Você pode editar as frases diretamente aqui.
+- style.css: cores, fontes, tamanhos e animações visuais.
+- script.js: interações do envelope, Polaroids e fogos de estrelas.
+
+FOTOS:
+Coloque as três imagens na pasta fotos com estes nomes:
+foto1.jpg
+foto2.jpg
+foto3.jpg
+
+Para abrir:
+Dê dois cliques em index.html ou abra-o em um navegador.
+A fonte do Google Fonts precisa de internet; o restante funciona localmente.
+
+OBSERVAÇÃO:
+O projeto usa HTML, CSS e JavaScript (não Java). O JavaScript controla as interações e desenha os fogos em formato de estrela oca.

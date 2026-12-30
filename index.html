@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5e7e5">
+  <title>Uma carta para Bia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="light-ray ray-one"></span><span class="light-ray ray-two"></span>
+    <span class="petal petal-one"></span><span class="petal petal-two"></span>
+    <span class="petal petal-three"></span><span class="petal petal-four"></span>
+    <span class="petal petal-five"></span>
+  </div>
+
+  <main>
+    <section class="scene envelope-scene" id="envelopeScene">
+      <p class="eyebrow">UM CARINHO EM FORMA DE CARTA</p>
+      <h1>Uma cartinha<br><em>para você, Bia.</em></h1>
+      <p class="instruction" id="envelopeInstruction">Arraste o selo para abrir a carta</p>
+      <div class="envelope-wrap" id="envelopeWrap">
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-peek"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="seal" id="seal" role="button" tabindex="0" aria-label="Arraste o selo rose gold para abrir a carta">
+            <span> B </span>
+          </div>
+        </div>
+      </div>
+      <p class="tiny-note">Feita especialmente para você</p>
+    </section>
+
+    <section class="scene letter-scene hidden" id="letterScene" aria-label="Carta de aniversário">
+      <article class="letter-paper">
+        <div class="letter-date">31 do 12</div>
+        <div class="letter-content" id="letterContent">
+          <p class="salutation">Bia,</p>
+          <p>Hoje é seu dia, e eu não poderia deixar essa data passar sem te escrever algumas palavras.</p>
+          <p>É uma pena não poder estar aí para comemorar com você pessoalmente, dar um abraço e participar um pouquinho desse momento.</p>
+          <p>Mesmo com a distância e com a correria do dia a dia, existem pessoas por quem a gente continua tendo um carinho enorme, independentemente de quanto tempo passa ou de quantas vezes consegue conversar. E você é uma dessas pessoas.</p>
+          <p>Quero te desejar muita saúde, muitos anos de vida e, principalmente, muitos motivos para sorrir. Espero que a vida também reserve momentos leves para você, que nem sempre precisa estar cuidando de tudo e de todos.</p>
+          <p>Você merece receber um pouco de todo o carinho que já ofereceu às pessoas ao seu redor.</p>
+          <p>E, como seu aniversário chega pertinho de um novo ano, quero aproveitar para desejar que esse novo ciclo seja cheio de prosperidade, boas oportunidades e realizações. Que você tenha tranquilidade nos dias corridos, motivos sinceros para comemorar e tempo para aproveitar tudo aquilo que conquista.</p>
+          <p>Desejo de coração que você, o Paco, o Tony e a Mariazinha tenham sempre muita saúde, união e felicidade. Que não faltem momentos bons em família, abraços demorados e lembranças que vocês guardem com carinho.</p>
+          <p>Espero que seu dia seja tão especial quanto você. Mesmo de longe, estou torcendo para que a vida seja generosa com você e com todos aí.</p>
+          <p class="signoff">Com carinho,<br><span>e os melhores desejos para esse novo ciclo.</span></p>
+        </div>
+        <div class="letter-footer">
+          <span>Uma lembrança feita com carinho</span>
+          <button class="note-button" id="noteButton" disabled>
+            <span>Tem mais uma coisinha...</span><span class="note-arrow">↗</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <section class="scene memories-scene hidden" id="memoriesScene">
+      <p class="eyebrow">ALGUMAS LEMBRANÇAS</p>
+      <h2>Um pedacinho do que ficou.</h2>
+      <p class="memory-instruction">Toque na fotografia para descobrir a mensagem que está guardada atrás.</p>
+      <div class="photo-stage">
+        <button class="polaroid polaroid-back back-two" tabindex="-1" aria-hidden="true"></button>
+        <button class="polaroid polaroid-back back-one" tabindex="-1" aria-hidden="true"></button>
+        <button class="polaroid active-photo" id="activePhoto" aria-label="Virar fotografia para revelar a mensagem">
+          <span class="photo-front">
+            <img id="photoImage" src="fotos/foto1.jpg" alt="Fotografia de uma lembrança especial" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'">
+            <span class="photo-placeholder">Adicione aqui<br> a foto 1</span>
+            <span class="photo-caption">Uma lembrança especial</span>
+          </span>
+          <span class="photo-back">
+            <span class="back-label">UM CARINHO PARA VOCÊ</span>
+            <span class="back-message" id="backMessage">Algumas pessoas deixam lembranças que o tempo não apaga.</span>
+            <span class="back-heart">♡</span>
+          </span>
+        </button>
+      </div>
+      <div class="photo-controls">
+        <span class="photo-count" id="photoCount">1 de 3</span>
+        <button class="next-photo" id="nextPhoto" disabled aria-label="Próxima fotografia">→</button>
+      </div>
+      <p class="tap-hint" id="tapHint">Toque na Polaroid para virar</p>
+    </section>
+
+    <section class="scene finale-scene hidden" id="finaleScene">
+      <div class="finale-glow"></div>
+      <p class="eyebrow">COM TODO O MEU CARINHO</p>
+      <h2>Um feliz aniversário<br><em>e um próspero Ano Novo!</em></h2>
+      <p class="finale-message">Que o novo ano traga luz, saúde, prosperidade e muitos motivos para sorrir. Para você e para toda a sua família.</p>
+      <p class="final-signature">Com carinho ♡</p>
+      <canvas id="fireworks" aria-hidden="true"></canvas>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
